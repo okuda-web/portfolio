@@ -1008,3 +1008,23 @@ img {
     letter-spacing: -1px;
   }
 }
+.hero-title {
+  font-size: clamp(42px, 6.5vw, 82px) !important;
+  line-height: 1.35 !important;
+  letter-spacing: -2px !important;
+  font-weight: 600;
+}
+
+.hero-title span {
+  font-family: "Noto Sans JP", sans-serif !important;
+  font-style: normal !important;
+  font-weight: 400;
+  color: var(--accent);
+}
+
+@media (max-width: 600px) {
+  .hero-title {
+    font-size: 35px !important;
+    letter-spacing: -1px !important;
+  }
+}
