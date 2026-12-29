@@ -270,9 +270,9 @@ img {
 .works-title h2,
 .service-heading h2,
 .process-heading h2 {
-  font-size: clamp(65px, 9vw, 115px);
-  line-height: 0.95;
-  letter-spacing: -6px;
+  font-size: clamp(52px, 6.5vw, 82px);
+  line-height: 1.1;
+  letter-spacing: -3px;
   font-weight: 500;
 }
 
