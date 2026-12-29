@@ -989,3 +989,22 @@ img {
   }
 
 }
+
+/* 制作実績・サービス・制作の流れの見出しサイズ調整 */
+.works-title h2,
+.service-heading h2,
+.process-heading h2 {
+  font-size: clamp(42px, 5.2vw, 78px) !important;
+  line-height: 1.1;
+  letter-spacing: -2px;
+}
+
+/* スマートフォン */
+@media (max-width: 600px) {
+  .works-title h2,
+  .service-heading h2,
+  .process-heading h2 {
+    font-size: 40px !important;
+    letter-spacing: -1px;
+  }
+}
